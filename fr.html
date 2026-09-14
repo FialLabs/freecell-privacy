@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Confidentialité et conditions — Cellier FreeCell</title>
+<meta name="description" content="Politique de confidentialité et conditions d'utilisation de Cellier FreeCell, un jeu de Fial Labs.">
+<style>
+  /* Le tapis de Cellier FreeCell, et une carte posée dessus. */
+  :root {
+    --tapis: #1e4d36;
+    --tapis-sombre: #163b2a;
+    --carte: #fbf7ee;
+    --encre: #1e2a24;        /* 14,6:1 sur la carte */
+    --encre-sourde: #4f5f57; /* 6,6:1 sur la carte */
+    --enseigne: #1d6b45;     /* 5,7:1 sur la carte */
+    --trait: #d9d2c2;
+    --clair: #e8efe9;        /* 11,7:1 sur le tapis */
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+    background: radial-gradient(ellipse at 50% 0%, var(--tapis) 0%, var(--tapis-sombre) 100%);
+    color: var(--encre);
+    min-height: 100vh;
+    padding: 40px 20px 60px;
+  }
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    background: var(--carte);
+    border-radius: 16px;
+    padding: 40px clamp(20px, 5vw, 48px);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+  }
+  h1 { color: var(--enseigne); font-size: 26px; line-height: 1.25; margin: 0 0 6px; }
+  .updated { color: var(--encre-sourde); font-size: 13px; margin: 0 0 12px; }
+  .langue { font-size: 14px; margin: 0 0 24px; color: var(--encre-sourde); }
+  nav { margin: 0 0 32px; font-size: 15px; }
+  nav a { margin-right: 18px; }
+  h2 { font-size: 20px; margin: 40px 0 6px; padding-top: 12px; border-top: 1px solid var(--trait); }
+  h3 { font-size: 17px; margin: 26px 0 8px; }
+  p, li { line-height: 1.6; font-size: 15px; }
+  li { margin-bottom: 6px; }
+  a { color: var(--enseigne); }
+  code { font-size: 14px; }
+  .phrase { background: #eef3ee; border-left: 3px solid var(--enseigne); padding: 14px 18px; border-radius: 8px; margin: 22px 0; }
+  .phrase p { margin: 0; }
+  #editeur-legal p { color: var(--encre-sourde); font-size: 14px; }
+  footer { text-align: center; color: var(--clair); font-size: 13px; margin-top: 28px; }
+  footer a { color: var(--clair); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Cellier FreeCell — confidentialité et conditions</h1>
+  <p class="updated">Dernière mise à jour : 13 septembre 2026</p>
+  <p class="langue"><a href="./" lang="en" hreflang="en">English version</a> — les deux versions disent la même chose ; celle-ci a été écrite la première.</p>
+
+  <nav>
+    <a href="#confidentialite">Politique de confidentialité</a>
+    <a href="#conditions">Conditions d'utilisation</a>
+  </nav>
+
+  <h2 id="confidentialite">Politique de confidentialité</h2>
+
+  <div class="phrase">
+    <p><strong>Cellier FreeCell ne vous demande rien et ne garde rien de vous.</strong>
+    Tout ce que le jeu retient reste sur votre téléphone. La seule chose qui parle au réseau,
+    c'est la régie publicitaire de Google, et aucune annonce ne s'affiche sans votre demande.</p>
+  </div>
+
+  <h3>Qui édite Cellier FreeCell</h3>
+  <p>Cellier FreeCell est développé par <strong>Fial Labs</strong>. Pour toute question concernant cette politique, ou pour exercer vos droits : <a href="mailto:fiallabs@gmail.com">fiallabs@gmail.com</a></p>
+
+  <h3>Ce que Cellier FreeCell collecte</h3>
+  <p><strong>Rien.</strong> Le jeu ne vous demande pas de compte, pas de nom, pas d'adresse électronique, pas de numéro de téléphone. Il ne demande ni localisation, ni contacts, ni photos, ni micro, ni caméra.</p>
+  <p>Il ne contient aucun outil de mesure d'audience, aucun rapport de plantage et aucun code de suivi. La seule bibliothèque tierce est la régie publicitaire de Google, décrite plus bas.</p>
+
+  <h3>Ce que Cellier FreeCell enregistre sur votre appareil</h3>
+  <p>Tout est stocké localement, dans l'espace privé de l'application, et n'est transmis nulle part :</p>
+  <ul>
+    <li><strong>vos réglages</strong> — la langue, les quatre couleurs, la montée automatique, le toucher unique, la main, le son, les vibrations, le dos de cartes choisi ;</li>
+    <li><strong>votre stock d'indices</strong> ;</li>
+    <li><strong>vos statistiques</strong> — donnes gagnées, donnes finies par le solveur, donnes abandonnées, donnes du jour, meilleur nombre de coups et meilleur temps ;</li>
+    <li><strong>la partie en cours</strong> — le numéro de la donne, les coups joués, le temps.</li>
+  </ul>
+  <p>Ces informations disparaissent entièrement si vous désinstallez l'application ou si vous effacez ses données depuis les réglages d'Android. <strong>Nous n'en avons aucune copie</strong>, et nous ne pouvons pas les restaurer.</p>
+
+  <h3>Le solveur</h3>
+  <p>Le jeu vérifie qu'une donne est gagnable, propose un indice et peut montrer une solution. <strong>Tout ce calcul se fait sur votre téléphone.</strong> Aucune position, aucun coup, aucun numéro de donne n'est envoyé à un serveur : il n'y a pas de serveur.</p>
+
+  <h3>Le code de reprise</h3>
+  <p>Cellier FreeCell vous propose un code qui contient votre progression, pour la transporter sur un autre appareil. <strong>Ce code est calculé et relu entièrement sur votre téléphone.</strong> Il ne passe par aucun serveur, personne d'autre que vous ne le connaît, et nous ne pouvons pas le retrouver à votre place.</p>
+
+  <h3>Publicité</h3>
+  <p><strong>Cellier FreeCell n'impose aucune publicité.</strong> Aucune annonce ne s'affiche entre deux donnes, au lancement, ni à aucun moment que vous n'ayez choisi. Le jeu propose des annonces <em>récompensées</em> à deux endroits seulement, et toujours sur votre demande : pour recharger le stock d'indices, et pour voir la solution d'une donne. Dans les deux cas, vous pouvez refuser ; voir une solution peut aussi se payer avec des indices du stock.</p>
+  <p>Ces annonces sont fournies par <strong>Google AdMob</strong>. Nous préférons le dire précisément : <strong>la régie démarre au lancement du jeu</strong>, recueille votre consentement là où il est requis, puis charge une annonce à l'avance pour qu'elle soit prête si vous la demandez. Ce chargement contacte Google dès le lancement, même si vous ne regardez jamais d'annonce. À cette occasion, AdMob peut collecter l'identifiant publicitaire de votre appareil et des données techniques (type d'appareil, version d'Android, adresse IP approximative) pour sélectionner et mesurer les annonces affichées. Ces données sont traitées par Google selon sa propre politique de confidentialité : <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>. Nous n'y avons pas accès et n'en recevons aucune copie.</p>
+
+  <h3>Votre consentement et vos préférences publicitaires</h3>
+  <p>Si vous résidez dans l'Union européenne, au Royaume-Uni ou en Suisse, un formulaire de consentement vous est présenté au premier lancement, avant toute annonce. Vous pouvez revenir sur votre choix à tout moment depuis les réglages du jeu, entrée <strong>« Préférences publicitaires »</strong>.</p>
+  <p>Sur tout appareil Android, vous pouvez aussi réinitialiser ou supprimer votre identifiant publicitaire, ou désactiver la publicité personnalisée, depuis les paramètres de votre appareil (Paramètres › Google › Annonces).</p>
+
+  <h3>Autorisations Android</h3>
+  <p>Le jeu déclare deux autorisations pour son propre compte :</p>
+  <ul>
+    <li><code>INTERNET</code> — pour la régie publicitaire : charger une annonce à l'avance, et l'afficher quand vous la demandez. Rien d'autre dans le jeu ne se sert du réseau ;</li>
+    <li><code>VIBRATE</code> — pour la petite vibration de prise et de pose des cartes. Elle se coupe dans les réglages.</li>
+  </ul>
+  <p>La bibliothèque AdMob apporte les siennes, que nous préférons nommer plutôt que taire : <code>ACCESS_NETWORK_STATE</code> (savoir si le réseau est disponible), <code>AD_ID</code> et <code>ACCESS_ADSERVICES_*</code> (l'identifiant publicitaire et les services publicitaires d'Android), <code>WAKE_LOCK</code> et <code>FOREGROUND_SERVICE</code> (utilisées par Google pendant la lecture d'une annonce). Aucune de ces autorisations n'est dite « dangereuse » par Android : elles ne donnent accès ni à vos fichiers, ni à vos contacts, ni à votre position.</p>
+
+  <h3>Ce qui s'achète dans le jeu</h3>
+  <p><strong>Rien. Il n'y a aucun achat en argent réel, aucun paiement, et aucune donnée bancaire.</strong> Le stock d'indices se reconstitue en gagnant des donnes, ou par une annonce si vous le souhaitez. Les dos de cartes se débloquent en jouant, jamais par une annonce ni par un paiement.</p>
+
+  <h3>Enfants</h3>
+  <p>Cellier FreeCell s'adresse à un public général et n'est pas conçu pour les enfants de moins de 13 ans. L'application n'est pas inscrite au programme « Designed for Families » de Google Play. Le jeu lui-même ne collecte aucune donnée, et n'en collecte donc aucune concernant des enfants.</p>
+
+  <h3>Vos droits</h3>
+  <p>Le règlement européen sur la protection des données vous donne des droits d'accès, de rectification, d'effacement et d'opposition sur les données personnelles vous concernant.</p>
+  <p><strong>Nous ne détenons aucune donnée personnelle vous concernant</strong>, il n'y a donc rien à consulter, corriger ni effacer de notre côté. Les informations du jeu sont sur votre appareil, sous votre seul contrôle. Pour les données traitées par Google au titre de la publicité, les demandes s'adressent directement à Google, via <a href="https://myaccount.google.com" target="_blank" rel="noopener">myaccount.google.com</a>.</p>
+  <p>Vous pouvez tout de même nous écrire à <a href="mailto:fiallabs@gmail.com">fiallabs@gmail.com</a> pour toute question, et vous avez le droit d'introduire une réclamation auprès de la CNIL.</p>
+
+  <h3>Transferts hors de l'Union européenne</h3>
+  <p>Le jeu ne transmet rien lui-même. Les données que Google AdMob collecte peuvent être traitées hors de l'Union européenne, dans les conditions décrites par la politique de confidentialité de Google.</p>
+
+  <h3>Modifications</h3>
+  <p>Cette politique peut évoluer. La date de dernière mise à jour figure en haut de ce document, et toute modification sera publiée à la même adresse avant d'entrer en vigueur dans l'application.</p>
+
+  <h2 id="conditions">Conditions d'utilisation</h2>
+
+  <div id="editeur-legal"></div>
+
+  <h3>1. Objet</h3>
+  <p>Les présentes conditions régissent l'utilisation de l'application mobile Cellier FreeCell, éditée par Fial Labs. Installer ou utiliser l'application vaut acceptation de ces conditions.</p>
+
+  <h3>2. Accès et âge minimum</h3>
+  <p>Cellier FreeCell est gratuite et destinée à un public général. Elle n'est pas conçue pour les enfants et son usage est réservé aux personnes âgées de <strong>13 ans ou plus</strong>. Un mineur de moins de 18 ans doit obtenir l'accord de la personne exerçant l'autorité parentale.</p>
+
+  <h3>3. Ce que vous pouvez faire</h3>
+  <p>Nous vous accordons un droit d'usage personnel, non exclusif et non cessible de l'application, pour votre propre divertissement, sur les appareils que vous possédez ou contrôlez.</p>
+
+  <h3>4. Ce que vous ne pouvez pas faire</h3>
+  <ul>
+    <li>décompiler, désassembler ou tenter d'extraire le code source de l'application, sauf dans la mesure permise par la loi ;</li>
+    <li>modifier l'application, ou en distribuer une version modifiée ;</li>
+    <li>la revendre, la louer, ou la redistribuer en dehors des magasins d'applications officiels ;</li>
+    <li>utiliser des moyens automatisés ou détournés pour altérer la progression, le stock d'indices ou le contenu déblocable.</li>
+  </ul>
+
+  <h3>5. Les indices et les dos de cartes</h3>
+  <ul>
+    <li><strong>Le stock d'indices n'a aucune valeur monétaire.</strong> Il ne s'achète pas avec de l'argent réel, ne se revend pas, ne s'échange pas, et ne donne droit à aucun remboursement ni contrepartie hors de l'application.</li>
+    <li><strong>Une annonce ne se regarde que si vous le décidez.</strong> Regarder une annonce récompensée recharge le stock d'indices ou montre une solution ; rien dans le jeu n'est retenu contre vous si vous refusez.</li>
+    <li><strong>Ce qui se débloque ne change jamais le jeu.</strong> Les dos de cartes sont décoratifs : ils ne modifient ni les donnes, ni les règles, ni le solveur.</li>
+    <li>Les indices et les dos sont attachés aux données locales de votre appareil. Leur perte, quelle qu'en soit la cause, n'ouvre droit à aucune compensation.</li>
+  </ul>
+
+  <h3>6. Vos données sont chez vous — et vous en êtes seul dépositaire</h3>
+  <p>Cellier FreeCell ne collecte, ne transmet et ne conserve aucune donnée sur un serveur. Le détail figure dans la <a href="#confidentialite">politique de confidentialité</a> ci-dessus. Il en découle une conséquence que nous préférons écrire noir sur blanc :</p>
+  <ul>
+    <li>désinstaller l'application, ou effacer ses données, <strong>supprime définitivement votre progression, vos statistiques et votre stock d'indices</strong> ;</li>
+    <li>le code de reprise est le seul moyen de les transporter ailleurs. Il est calculé sur votre appareil et n'est connu que de vous : <strong>nous ne pouvons pas le retrouver, ni restaurer une progression perdue.</strong></li>
+  </ul>
+
+  <h3>7. Les donnes</h3>
+  <p>Les donnes portent la numérotation classique, de 1 à 1 000 000, et chaque donne proposée par le jeu a été vérifiée gagnable par son solveur, sur votre appareil. Quelques numéros de cette numérotation sont connus pour n'avoir aucune solution : le jeu le dit avant de les distribuer. Cette vérification est une aide, pas une garantie contractuelle : le jeu est fourni en l'état.</p>
+
+  <h3>8. Publicité</h3>
+  <p>L'application propose des annonces récompensées fournies par Google AdMob, uniquement sur votre demande, aux deux endroits décrits dans la politique de confidentialité. Aucune annonce n'est imposée. La disponibilité d'une annonce dépend de Google et du réseau ; quand aucune annonce n'est disponible, le jeu le dit et rien ne vous est retiré.</p>
+
+  <h3>9. Disponibilité, modifications et arrêt</h3>
+  <p>L'application est fournie en l'état, sans garantie de disponibilité ininterrompue ni d'absence de défaut. Nous pouvons la modifier, en suspendre la distribution ou cesser de la maintenir à tout moment. Une version déjà installée continue de fonctionner : elle ne dépend d'aucun serveur pour tourner, seules les annonces en dépendent.</p>
+
+  <h3>10. Propriété intellectuelle</h3>
+  <p>L'application, son code, ses dessins, ses sons, ses textes et le nom Cellier FreeCell appartiennent à Fial Labs et sont protégés par le droit de la propriété intellectuelle. Ces conditions ne vous en transfèrent aucun droit, hors le droit d'usage de l'article 3. Les règles du jeu de FreeCell, elles, n'appartiennent à personne.</p>
+
+  <h3>11. Responsabilité</h3>
+  <p>Dans les limites permises par la loi, notre responsabilité ne saurait être engagée pour les dommages indirects résultant de l'usage ou de l'impossibilité d'usage de l'application, ni pour la perte des données locales, dont la sauvegarde par le code de reprise vous appartient.</p>
+  <p>Aucune clause des présentes ne limite les droits que la loi française reconnaît au consommateur, notamment la garantie légale de conformité.</p>
+
+  <h3>12. Modification des conditions</h3>
+  <p>Ces conditions peuvent être modifiées. La date de dernière mise à jour figure en haut du document, et toute version modifiée est publiée à cette adresse. Si vous n'acceptez pas une modification, il vous appartient de cesser d'utiliser l'application et de la désinstaller.</p>
+
+  <h3>13. Droit applicable et juridiction</h3>
+  <p>Les présentes conditions sont soumises au <strong>droit français</strong>. À défaut de règlement amiable, les tribunaux français sont compétents. Si vous êtes consommateur résidant dans l'Union européenne, vous conservez le bénéfice des règles de protection impératives du pays de votre résidence habituelle.</p>
+
+  <h3>14. Contact</h3>
+  <p><a href="mailto:fiallabs@gmail.com">fiallabs@gmail.com</a></p>
+</main>
+<footer>Cellier FreeCell — Fial Labs · <a href="./" lang="en">English version</a></footer>
+<script src="https://cdn.jsdelivr.net/gh/FialLabs/editeur-legal@main/editeur-legal.js"></script>
+</body>
+</html>
